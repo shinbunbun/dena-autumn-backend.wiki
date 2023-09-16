@@ -10,6 +10,17 @@
 |GET|/theme/theme_id|お題を取得|
 |GET|/answer?from_user_id=1&to_user_id=2&theme_id=1|回答画面への遷移|
 
+# DB
+|User|id|
+||name|
+||is_new|
+|Theme|id|
+||name|
+|Answer|id|
+||content|
+||user_id|
+||theme_id|
+
 # slack通知
 - 最初の人（新規メンバー）への回答の要求
 - 指名が入った人へ回答の要求
