@@ -1,1 +1,8 @@
 # API設計
+
+|メソッド|エンドポイント|機能|その他|
+|---|---|---|---|
+|GET|/answers?user_id|あるユーザーの回答を取得する|
+|POST|/answer|ユーザーの回答を送信する|bodyにtheme_id,user_id,回答内容を含めて送る
+|GET|/user/user_id|ユーザー情報を取得|
+|GET|/theme/theme_id|お題を取得|
