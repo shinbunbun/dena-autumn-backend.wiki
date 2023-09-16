@@ -7,6 +7,7 @@
 |POST|/answer|ユーザーの回答を送信する|bodyにtheme_id,user_id,回答内容を含めて送る
 |GET|/user/user_id|ユーザー情報を取得|
 |GET|/theme/theme_id|お題を取得|
+|GET|/answer?from_user_id=1&to_user_id=2&theme_id=1|回答画面への遷移|
 
 # slack通知
 - 最初の人（新規メンバー）への回答の要求
