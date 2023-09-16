@@ -6,7 +6,7 @@
 |GET|/answers?user_id|あるユーザーの回答を取得する|
 |POST|/answer|ユーザーの回答を送信する|bodyにtheme_id,user_id,回答内容を含めて送る
 |GET|/user/user_id|ユーザー情報を取得|
-|POST|/user/user_id|ユーザー情報を登録|
+|POST|/user|ユーザー情報を登録(bodyにuser_idとnameを含める)|
 |GET|/theme/theme_id|お題を取得|
 |GET|/answer?from_user_id=1&to_user_id=2&theme_id=1|回答画面への遷移|
 
