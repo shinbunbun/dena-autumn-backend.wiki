@@ -3,12 +3,15 @@
 |メソッド|エンドポイント|機能|その他|
 |---|---|---|---|
 |GET|/users |全ユーザー取得|
-|GET|/answers?user_id|あるユーザーの回答を取得する|
-|POST|/answer|ユーザーの回答を送信する|bodyにtheme_id,user_id,回答内容を含めて送る
+|GET|/answers?user_id=1|あるユーザーIDの回答を取得する|
+|GET|/answers?user_name=taro|あるユーザー名の回答を取得する|
+|GET|/answers|全ての回答を取得する|
+|POST|/answer|ユーザーの回答を送信する|bodyにtheme_id,user_id,contentを含める
 |GET|/user/user_id|ユーザー情報を取得|
-|POST|/user|ユーザー情報を登録(bodyにuser_idとnameを含める)|
+|POST|/user|ユーザー情報を登録|bodyにuser_idとnameを含める
 |GET|/theme/theme_id|お題を取得|
 |GET|/answer?from_user_id=1&to_user_id=2&theme_id=1|回答画面への遷移|
+|POST|/theme|お題を作成|
 
 # DB
 |Table|column|
