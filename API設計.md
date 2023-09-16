@@ -11,6 +11,8 @@
 |GET|/answer?from_user_id=1&to_user_id=2&theme_id=1|回答画面への遷移|
 
 # DB
+|Table|column|
+|---|---|
 |User|id|
 ||name|
 ||is_new|
