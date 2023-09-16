@@ -10,7 +10,7 @@
 |GET|/user/user_id|ユーザー情報を取得|
 |POST|/user|ユーザー情報を登録|bodyにuser_idとnameを含める
 |GET|/theme/theme_id|お題を取得|
-|GET|/answer?from_user_id=1&to_user_id=2&theme_id=1|回答画面への遷移|
+|GET|/answer?from_user_id=1&to_user_id=2&theme_id=1|回答画面への遷移|slackに送るURL
 |POST|/theme|お題を作成|
 
 # DB
